@@ -1,0 +1,1 @@
+DESTlib is a Python-based discrete-event simulation toolkit library for modeling, running, and analyzing systems such as toll booths, queues, or other service-based processes. The library provides flexibility to define systems, entities, time distributions, and more.
